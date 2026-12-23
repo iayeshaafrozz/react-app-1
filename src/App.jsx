@@ -13,7 +13,7 @@ export default function App() {
             <i className="dot" />
             Live on Docker
           </div>
-          <h1>Rayyan CI/CD Demo v1</h1>
+          <h1>Rayyan CI/CD Demo v2</h1>
           <p className="sub">Automated with Jenkins, Docker and React</p>
 
           <div className="pipeline">
